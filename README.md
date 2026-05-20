@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Devesh Vashisth
 
-<!--
-**deveshvashisth485/deveshvashisth485** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
+* 🎓 B.Tech CSE Student
+* ☁️ Interested in DevOps & Cloud Computing
+* 💻 Learning Full Stack Development & Data Analytics
+* 🐧 Exploring Linux, Git, Docker & Python
+* 🚀 Passionate about learning new technologies
 
-Here are some ideas to get you started:
+## Technical Skills
+* Linux
+* Git & GitHub
+* Python
+* HTML & CSS
+* JavaScript (Basic)
+* MySQL
+* MS Excel & PowerPoint
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently Learning
+* DevOps Tools
+* Cloud Computing
+* Docker & Automation
+* Backend Development
+
+## Connect With Me
+📧 Email: [deveshvashisth485@gmail.com](mailto:deveshvashisth485@gmail.com)
